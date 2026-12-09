@@ -10,8 +10,8 @@ Studio IA est un atelier de développement natif, écrit en Rust avec `eframe` /
 
 ## Installation sous Windows
 
-1. Ouvrir la page [Releases](https://github.com/7cf7231322/iastudio/releases) et télécharger l’installateur Windows de la version souhaitée (`Studio-IA-Setup.exe`).
-2. Lancer l’installateur puis Studio IA depuis Windows.
+1. Ouvrir la page [Releases](https://github.com/7cf7231322/iastudio/releases) et choisir l’installateur Windows (`studio-ia-windows-x64-setup.exe`) ou l’archive portable (`studio-ia-windows-x64-portable.zip`).
+2. Lancer l’installateur, ou extraire l’archive et démarrer `studio-ia-windows-x64.exe`.
 3. Ouvrir un dossier de projet.
 4. Dans **Connexions**, sélectionner ou détecter les CLI déjà installées. Utiliser **Se connecter** pour ouvrir la CLI concernée et effectuer l’authentification auprès de son fournisseur.
 5. Dans le chat, choisir le fournisseur et le modèle proposés par les CLI configurées.
